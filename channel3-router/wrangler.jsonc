@@ -5,6 +5,12 @@
   "cache": {
     "enabled": true
   },
+  "routes": [
+    {
+      "pattern": "channel03.grrchannel.com",
+      "custom_domain": true
+    }
+  ],
   "r2_buckets": [
     {
       "binding": "GRR_BUCKET",
